@@ -48,3 +48,5 @@ was reinkommt.
 | [ha-addon-warema-bridge](https://github.com/BaronT808/ha-addon-warema-bridge) | Add-on für Home Assistant für Warema-WMS-Rollläden, mit automatischer Wiederherstellung, wenn der USB-Stick die Verbindung verliert |
 
 Alle Projekte sind kostenlos und quelloffen.
+
+
