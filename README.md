@@ -1,3 +1,9 @@
+**[English](#english) · [Deutsch](#deutsch)**
+
+---
+
+## English
+
 ### Hi, I'm Tobi 👋
 
 Smart-home tinkerer with a large Home Assistant setup. I am not a programmer: my projects are created
@@ -20,17 +26,25 @@ All projects are free and open source.
 
 ---
 
+## Deutsch
+
 ### Hallo, ich bin Tobi 👋
 
 Smart-Home-Bastler mit einem großen Home-Assistant-System. Ich bin kein Programmierer: Meine Projekte entstehen
 zusammen mit Claude (KI-Assistent von Anthropic). Ich teste alles auf meinen eigenen Geräten und entscheide,
 was reinkommt.
 
-- **ha-grid-frequency-monitor** – Integration für Home Assistant: überwacht die Netzfrequenz mit Warnungen,
-  Tagesstatistik und Ereignisliste.
-- **esphome-grid-frequency** – ESPHome-Komponente: misst die Netzfrequenz selbst, mit einem ESP32 und einem
-  Stück Draht.
-- **ha-addon-warema-bridge** – Add-on für Warema-WMS-Rollläden mit automatischer Wiederherstellung, wenn der
-  USB-Stick die Verbindung verliert.
+**Netzfrequenz – das Stromnetz im Blick**
+
+| Projekt | Was es ist |
+|---|---|
+| [ha-grid-frequency-monitor](https://github.com/BaronT808/ha-grid-frequency-monitor) | Integration für Home Assistant (HACS): überwacht die Netzfrequenz von Kontinentaleuropa und Großbritannien aus mehreren öffentlichen Quellen, mit Warnungen, Tagesstatistik und Ereignisliste |
+| [esphome-grid-frequency](https://github.com/BaronT808/esphome-grid-frequency) | ESPHome-Komponente: misst die Netzfrequenz selbst, mit einem ESP32 und einem Stück Draht – die lokale, unabhängige Quelle für die Integration |
+
+**Weitere Projekte**
+
+| Projekt | Was es ist |
+|---|---|
+| [ha-addon-warema-bridge](https://github.com/BaronT808/ha-addon-warema-bridge) | Add-on für Home Assistant für Warema-WMS-Rollläden, mit automatischer Wiederherstellung, wenn der USB-Stick die Verbindung verliert |
 
 Alle Projekte sind kostenlos und quelloffen.
