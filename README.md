@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hi, I'm Tobi 👋
 
-<!--
-**BaronT808/BaronT808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Smart-home tinkerer with a large Home Assistant setup. I am not a programmer: my projects are created
+together with Claude (Anthropic's AI assistant). I test everything on my own devices and decide what goes in.
 
-Here are some ideas to get you started:
+**Grid frequency – watch the power grid**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+|---|---|
+| [ha-grid-frequency-monitor](https://github.com/BaronT808/ha-grid-frequency-monitor) | Home Assistant integration (HACS): monitors the grid frequency of Continental Europe and Great Britain from several public sources, with alerts, daily statistics and an event list |
+| [esphome-grid-frequency](https://github.com/BaronT808/esphome-grid-frequency) | ESPHome component: measures the grid frequency yourself with an ESP32 and a piece of wire – the local, independent source for the integration |
+
+**Other projects**
+
+| Project | What it is |
+|---|---|
+| [ha-addon-warema-bridge](https://github.com/BaronT808/ha-addon-warema-bridge) | Home Assistant add-on for Warema WMS blinds, with automatic recovery after the USB stick disconnects |
+
+All projects are free and open source.
+
+---
+
+### Hallo, ich bin Tobi 👋
+
+Smart-Home-Bastler mit einem großen Home-Assistant-System. Ich bin kein Programmierer: Meine Projekte entstehen
+zusammen mit Claude (KI-Assistent von Anthropic). Ich teste alles auf meinen eigenen Geräten und entscheide,
+was reinkommt.
+
+- **ha-grid-frequency-monitor** – Integration für Home Assistant: überwacht die Netzfrequenz mit Warnungen,
+  Tagesstatistik und Ereignisliste.
+- **esphome-grid-frequency** – ESPHome-Komponente: misst die Netzfrequenz selbst, mit einem ESP32 und einem
+  Stück Draht.
+- **ha-addon-warema-bridge** – Add-on für Warema-WMS-Rollläden mit automatischer Wiederherstellung, wenn der
+  USB-Stick die Verbindung verliert.
+
+Alle Projekte sind kostenlos und quelloffen.
